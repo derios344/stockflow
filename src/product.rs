@@ -12,5 +12,8 @@ impl Product {
         let total_price: f64 = self.quantity as f64 * self.price;
         total_price
     }
+    pub fn is_available(&self) -> bool {
+        self.quantity > 0
+    }
 }
 
