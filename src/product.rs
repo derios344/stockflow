@@ -8,6 +8,15 @@ pub struct Product {
 }
 
 impl Product {
+    pub fn new(id: u32, name: String, price: f64, quantity: u32) -> Product {
+        Product {
+            id,
+            name,
+            quantity,
+            price,
+        }
+    }
+
     pub fn total_value(&self) -> f64 {
         let total_price: f64 = self.quantity as f64 * self.price;
         total_price
