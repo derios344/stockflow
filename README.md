@@ -20,11 +20,27 @@ cargo run -- remove 1
 cargo run -- summary
 ```
 
+<<<<<<< HEAD
 Al usar `cargo run`, el separador `--` es necesario: todo lo que aparece después se pasa a StockFlow, no a Cargo. Por ejemplo, `cargo run -- --file inventario.json list`. Cargo está configurado para ocultar sus mensajes de compilación/ejecución por defecto; la salida de StockFlow sigue visible. Sin argumentos, StockFlow muestra la ayuda.
+=======
+- [x] Product data structure
+- [x] Inventory value calculation
+- [x] Product availability checking
+- [x] Inventory management
+- [x] JSON data persistence
+- [ ] Command-line interface
+>>>>>>> 5840ca7443be852cc0879a65816aaf1a3d1f3324
 
 También se puede compilar e invocar el ejecutable `stockflow` directamente. `--file` puede usarse antes o después del subcomando.
 
+<<<<<<< HEAD
 ## Comandos
+=======
+- Rust
+- Cargo
+- Serde
+- Clap (planned)
+>>>>>>> 5840ca7443be852cc0879a65816aaf1a3d1f3324
 
 - `list`: lista productos y el valor de cada stock.
 - `add`: crea un producto; los IDs deben ser únicos.
