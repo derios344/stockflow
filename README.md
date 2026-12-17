@@ -21,7 +21,7 @@ The project aims to provide tools for managing products, tracking stock quantiti
 
 - Rust
 - Cargo
-- Serde (planned)
+- Serde
 - Clap (planned)
 
 ## Project Status
