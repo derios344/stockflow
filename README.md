@@ -14,7 +14,7 @@ The project aims to provide tools for managing products, tracking stock quantiti
 - [x] Inventory value calculation
 - [x] Product availability checking
 - [x] Inventory management
-- [ ] JSON data persistence
+- [x] JSON data persistence
 - [ ] Command-line interface
 
 ## Technologies
